@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+*.pth
+kaggle.json
+ff_raw/
+ff_augmented/
+celebdf_crops/
+ff_test_h264_crf28/
+ff_test_per_method/
