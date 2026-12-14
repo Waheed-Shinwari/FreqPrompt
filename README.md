@@ -57,10 +57,10 @@ not a like-for-like robustness ranking.
 
 ## Citation
 ```bibtex
-@misc{ullah2026freqprompt,
+@misc{waheed2026freqprompt,
   title  = {FreqPrompt: Parameter-Efficient Compression-Robust Deepfake Detection
             via Frequency-Conditioned Prompt Tuning},
-  author = {Ullah, Waheed and Kiani, Hashir Moheed},
+  author = {Shinwari, Waheed and Kiani, Hashir Moheed},
   year   = {2026},
   howpublished = {\url{https://github.com/waheed01/FreqPrompt}}
 }
