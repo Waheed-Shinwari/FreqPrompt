@@ -1,0 +1,13 @@
+torch
+torchvision
+ftfy
+regex
+tqdm
+scipy
+scikit-learn
+matplotlib
+pandas
+opencv-python-headless
+Pillow
+thop
+huggingface_hub
